@@ -40,3 +40,8 @@ The list of Artists in the box is just the current list of subfolders for the cu
 
 ## Duplicating pages
 You may come across a few pages have more than one song on them. You could edit them using some other s/w and separate them out. If you can't be bothered with that, the _Duplicate_ button will just make another copy of the current page. You can then enter it twice with a different artist/title.
+
+## Filenames
+The artist names and titles you enter are being used as names of files. This places some restrictions on the characters that can be used in them. The program will prevent you entering any characters that are invalid. Of these, the most annoying one is ?. You also can't enter / and a number of other characters.
+
+You also can't enter different versions of the same song with the same artist and title, within the same book. I thinkk MobileSheets could probably cope with this, but the import couldn't. Either give them different titles, or just enter them all as one song.
