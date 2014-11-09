@@ -10,3 +10,26 @@ To extract the pages from a pdf, go to _File/Extract Images..._ and enter the pa
 Occasionally, there may be images in the pdf that can't be extracted. In my experience, these tend to be bad scans. The program will skip report the problem and skip them. If there are too many, you can cancel from the message box and the extract will stop.
 
 You don't have to use this program to extract the pages. If you would rather use something else, make sure you end up with a folder containing just the image files (nothing else - not the pdf, for example) and that they are in the order that you want to process them, in particular that songs that go over several pages display in order in Explorer. You can then enter the folder path at the top of the main page, and press _Load_ to set up the first song for identification.
+
+# Identifying Songs
+For each song, you need to identify 3 things:  
+1. The Artist,  
+2. The Title,  
+3. The pages that make up the song.
+
+To help with this, the program displays 2 pages side by side.
+
+The left hand page is the first page of the current song (it's actually the current first image in the folder, as songs are processed, their images are moved into subfolders by artist). You would normally type in the Artist and Title from that into the boxes above.
+
+You use the right hand page to define the end of the song. When you start to process a new song, this will show the second image in the folder. To define the end of the current song, you need to get the start of the next song displayed in this box before you press _Save_. If the current song is one page, then that's fine. Otherwise you need to press either the >> button or the _Page Down_ key until the start of the next song is displayed. If you go too far, press the << button or the _Page Up_ key to return.
+
+Once you have entered the Artist and Title, and defined the length of the song, press the _Save_ button. This will create a new subfolder for the artist, if there isn't one already, and move the current song's image files into it while renaming them with the title you entered. If there is more than one page, it also numbers them (the MobileSheets Batch Import will recognise them from that as one song and take the number off when it creates the title - although it will be confused by a title like '26-2'). Unless you have pressed other buttons, the _Save_ button should be the default, and so you only need to press _Return_. You don't usually need to use the mouse, or press buttons at all, while identifying songs, unless there is something unusual.
+
+## Undo
+Occasionally you will forget to check the right hand pane, and after the save you will find yourself looking at the middle of the last song in the left hand pane. If (or rather when) this happens, just select _Edit/Undo_ and the last save will be reversed, allowing you to re-enter it. You can also use this if you enter any other details wrong. The program only retains the last save.
+
+## Unwanted pages
+The pdf may include pages you don't want in MobileSheets, such as covers, photos and indexes. When you get to one of these, press the _Delete_ button. The program will delete the image in the left hand pane, and move on to the next one. Be careful, because there is no Undo for this.
+
+## The Artist Combo box
+The artist box is actually a modified combo box. As the subfolder each artist is added, it is also added to this box. Normally, however, you'll find don't ever need to pull the box down to select an artist without typing them in because this box will automatically select the next artist that matches the text you have started typing. for example, if you have already entered songs for John Coltrane and John McLaughlin you can just type John and then down-arrow to save yourself having to type in McLaughlin again.
