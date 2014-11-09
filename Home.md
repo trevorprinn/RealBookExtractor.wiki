@@ -33,3 +33,10 @@ The pdf may include pages you don't want in MobileSheets, such as covers, photos
 
 ## The Artist Combo box
 The artist box is actually a modified combo box. As the subfolder each artist is added, it is also added to this box. Normally, however, you'll find don't ever need to pull the box down to select an artist without typing them in because this box will automatically select the next artist that matches the text you have started typing. for example, if you have already entered songs for John Coltrane and John McLaughlin you can just type John and then down-arrow to save yourself having to type in McLaughlin again.
+
+If you try editing in this box, other just typing in and using backspace, you may find it doesn't behave quite as you expect. This combo box control was originally designed (many years ago in .net 1.1) to only allow selection of entries that were in the list. I put a quick hack in for the version in this program to allow new items to be entered in it, but I haven't bothered modifying it to handle all the editing keys correctly. I haven't found this a problem in using the program.
+
+The list of Artists in the box is just the current list of subfolders for the current book. The program doesn't keep any master list, so if you use it for another book you won't find the artists from the last one.
+
+## Duplicating pages
+You may come across a few pages have more than one song on them. You could edit them using some other s/w and separate them out. If you can't be bothered with that, the _Duplicate_ button will just make another copy of the current page. You can then enter it twice with a different artist/title.
