@@ -44,4 +44,22 @@ You may come across a few pages have more than one song on them. You could edit 
 ## Filenames
 The artist names and titles you enter are being used as names of files. This places some restrictions on the characters that can be used in them. The program will prevent you entering any characters that are invalid. Of these, the most annoying one is ?. You also can't enter / and a number of other characters.
 
-You also can't enter different versions of the same song with the same artist and title, within the same book. I thinkk MobileSheets could probably cope with this, but the import couldn't. Either give them different titles, or just enter them all as one song.
+You also can't enter different versions of the same song with the same artist and title, within the same book. I think MobileSheets could probably cope with this, but obviously this program can't. Either give them different titles, or just enter them all as one song.
+
+# Importing into MobileSheets
+Once you reach the end of the book, when the left hand box is blank and you can't enter anything in the artist and title boxes, you are ready to do a batch import into the MobileSheets Companion App. Follow the instructions for the Companion App and make sure on the Batch Import dialogue that:
+### Options
+1. The _directory_ is the folder that this program created on the desktop.
+1. _Scan All subdirectories_ is selected.
+1. _Use subdirectories for metadata_ is selected.
+1. _Scan for PDFs_ is **not** selected (although it shouldn't matter if it is, as there shouldn't be any).
+1. _Scan for Image Files_ is selected.
+1. _Delete Original Files After Import_ is **not** selected (although I haven't been able to work out what this does - selecting it does not delete anything on the PC, as far as I can see).
+1. Set _Create Subdirectory Per Song_, _Avoid Duplicate Songs_ and the Import Location as you want them.
+
+### Metadata Settings
+1. _Title_ is set to **Guess Title From Filename**.
+1. _Source_ and _Key_ are whatever you want.
+1. _Artist_ is **Unknown**.
+1. _Album/Book_ is the name of the book.
+etc... as you want.
