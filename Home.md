@@ -46,6 +46,9 @@ The artist names and titles you enter are being used as names of files. This pla
 
 You also can't enter different versions of the same song with the same artist and title, within the same book. I think MobileSheets could probably cope with this, but obviously this program can't. Either give them different titles, or just enter them all as one song.
 
+## Taking a break
+Don't worry about shutting down the program when you have had enough for the moment. Next time you start it, it will load up the folder as before ready to carry on.
+
 # Importing into MobileSheets
 Once you reach the end of the book, when the left hand box is blank and you can't enter anything in the artist and title boxes, you are ready to do a batch import into the MobileSheets Companion App. Follow the instructions for the Companion App and make sure on the Batch Import dialogue that:
 ### Options
