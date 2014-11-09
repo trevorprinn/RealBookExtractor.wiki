@@ -1,4 +1,4 @@
-This is a small program to help with the rather tedious task of getting pages from pdfs of the real books that you have bought into the MobileSheets Android app.
+This is a small program to help with the rather tedious task of getting pages from pdfs of the real books that you have bought into the [MobileSheets Android app](http://www.zubersoft.com/mobilesheets/).
 
 It combines two functions:
 1) Extracting the pages from the pdf as picture files.
@@ -52,14 +52,16 @@ Once you reach the end of the book, when the left hand box is blank and you can'
 1. The _directory_ is the folder that this program created on the desktop.
 1. _Scan All subdirectories_ is selected.
 1. _Use subdirectories for metadata_ is selected.
-1. _Scan for PDFs_ is **not** selected (although it shouldn't matter if it is, as there shouldn't be any).
+1. _Scan for PDFs_ is **not** selected  
+(although it shouldn't matter if it is, as there shouldn't be any).
 1. _Scan for Image Files_ is selected.
-1. _Delete Original Files After Import_ is **not** selected (although I haven't been able to work out what this does - selecting it does not delete anything on the PC, as far as I can see).
+1. _Delete Original Files After Import_ is **not** selected  
+(although I haven't been able to work out what this does - selecting it does not delete anything on the PC, as far as I can see).
 1. Set _Create Subdirectory Per Song_, _Avoid Duplicate Songs_ and the Import Location as you want them.
 
 ### Metadata Settings
 1. _Title_ is set to **Guess Title From Filename**.
 1. _Source_ and _Key_ are whatever you want.
 1. _Artist_ is **Unknown**.
-1. _Album/Book_ is the name of the book.
+1. _Album/Book_ is the name of the book.  
 etc... as you want.
