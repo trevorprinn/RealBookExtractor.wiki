@@ -6,6 +6,9 @@ It combines two functions:
 
 An installer for the current release is available at  
 http://tprinn.co.uk/RealBookExtractor/Real%20Book%20Extractor-1.2.0.msi
+There seems to be a problem with the 1.2.0 version outputting pages as negatives in which case
+http://tprinn.co.uk/RealBookExtractor/Real%20Book%20Extractor-1.1.0.msi
+may work better until I can get this fixed.
 
 # Extracting pages
 To extract the pages from a pdf, go to _File/Extract Images..._ and enter the path to the pdf in the dialogue. You can use the ... Browse button to find it. When you press OK the images on all the pages will be extracted, in order, into a new folder on the desktop with the same name as the pdf (that folder must not already exist). Once it has finished, you could move the folder somewhere else if you want, but it's easiest to just leave it there until you have finished sorting out the songs.
