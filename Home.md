@@ -5,9 +5,9 @@ It combines two functions:
 2) Displaying each song in turn and allowing the Artist, Title and set of pages making up the song to be entered, then moving them into a folder structure suitable for Batch Import into the MobileSheets Companion app.
 
 An installer for the current release is available at  
-http://tprinn.co.uk/RealBookExtractor/Real%20Book%20Extractor-1.2.0.msi
+http://tprinn.co.uk/RealBookExtractor/Real%20Book%20Extractor-1.2.0.msi  
 There seems to be a problem with the 1.2.0 version outputting pages as negatives in which case
-http://tprinn.co.uk/RealBookExtractor/Real%20Book%20Extractor-1.1.0.msi
+http://tprinn.co.uk/RealBookExtractor/Real%20Book%20Extractor-1.1.0.msi  
 may work better until I can get this fixed.
 
 # Extracting pages
