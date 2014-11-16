@@ -7,6 +7,19 @@ It combines two functions:
 An installer for the current release is available at  
 http://tprinn.co.uk/RealBookExtractor/Real%20Book%20Extractor-1.3.0.msi  
 
+# Contents
+1. [Extracting Pages](#extracting-pages)
+2. [Identifying Songs](#identifying-songs)
+    1. [Undo](#undo)
+    2. [Unwanted Pages](#unwanted-pages)
+    3. [The Artist Combo Box](#the-artist-combo-box)
+    4. [Duplicating Pages](#duplicating-pages)
+    5. [Filenames](#filenames)
+    6. [Taking a Break](#taking-a-break)
+1. [Importing into MobileSheets](#importing-into-mobilesheets)
+    2. [Options](#options)
+    3. [Metadata Settings](#metadata-settings) 
+
 # Extracting pages
 To extract the pages from a pdf, go to _File/Extract Images..._ and enter the path to the pdf in the dialogue. You can use the ... Browse button to find it. When you press OK the images on all the pages will be extracted, in order, into a new folder on the desktop with the same name as the pdf (that folder must not already exist). Once it has finished, you could move the folder somewhere else if you want, but I find it's easiest to just leave it there until you have finished sorting out the songs.
 
@@ -62,7 +75,8 @@ Don't worry about shutting down the program when you have had enough for the mom
 
 # Importing into MobileSheets
 Once you reach the end of the book, when the left hand box is blank and you can't enter anything in the artist and title boxes, you are ready to do a batch import into the MobileSheets Companion App. Follow the instructions for the Companion App and make sure on the Batch Import dialogue that:
-### Options
+
+## Options
 1. The _directory_ is the folder that this program created on the desktop.
 1. _Scan All subdirectories_ is selected.
 1. _Use subdirectories for metadata_ is selected.
@@ -73,7 +87,7 @@ Once you reach the end of the book, when the left hand box is blank and you can'
 (although I haven't been able to work out what this does - selecting it does not delete anything on the PC, as far as I can see).
 1. Set _Create Subdirectory Per Song_, _Avoid Duplicate Songs_ and the Import Location as you want them.
 
-### Metadata Settings
+## Metadata Settings
 1. _Title_ is set to **Guess Title From Filename**.
 1. _Source_ and _Key_ are whatever you want.
 1. _Artist_ is **Unknown**.
