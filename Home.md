@@ -1,8 +1,9 @@
 This is a small program to help with the rather tedious task of getting pages from pdfs of the real books that you have bought into the [MobileSheets Android app](http://www.zubersoft.com/mobilesheets/).
 
 It combines two functions:
-1) Extracting the pages from the pdf as picture files.
-2) Displaying each song in turn and allowing the Artist, Title and set of pages making up the song to be entered, then moving them into a folder structure suitable for Batch Import into the MobileSheets Companion app.
+
+1. Extracting the pages from the pdf as picture files.
+2. Displaying each song in turn and allowing the Artist, Title and set of pages making up the song to be entered, then moving them into a folder structure suitable for Batch Import into the MobileSheets Companion app.
 
 An installer for the current release is available at  
 http://tprinn.co.uk/RealBookExtractor/Real%20Book%20Extractor-1.3.0.msi  
@@ -37,6 +38,7 @@ MobileSheets Companion has a built in function for extracting the pages from pdf
 
 # Identifying Songs
 For each song, you need to identify 3 things:  
+
 1. The Artist,  
 2. The Title,  
 3. The pages that make up the song.
