@@ -6,7 +6,7 @@ It combines two functions:
 2. Displaying each song in turn and allowing the Artist, Title and set of pages making up the song to be entered, then moving them into a folder structure suitable for Batch Import into the MobileSheets Companion app.
 
 An installer for the current release is available at  
-http://tprinn.co.uk/RealBookExtractor/Real%20Book%20Extractor-1.3.0.msi  
+http://tprinn.co.uk/RealBookExtractor/Real%20Book%20Extractor-1.4.0.msi  
 
 # Contents
 1. [Extracting Pages](#extracting-pages)
@@ -15,6 +15,7 @@ http://tprinn.co.uk/RealBookExtractor/Real%20Book%20Extractor-1.3.0.msi
     2. [Unwanted Pages](#unwanted-pages)
     3. [The Artist Combo Box](#the-artist-combo-box)
     4. [Duplicating Pages](#duplicating-pages)
+    4. [Negatives](#negatives)
     5. [Filenames](#filenames)
     6. [Taking a Break](#taking-a-break)
 1. [Importing into MobileSheets](#importing-into-mobilesheets)
@@ -22,13 +23,13 @@ http://tprinn.co.uk/RealBookExtractor/Real%20Book%20Extractor-1.3.0.msi
     3. [Metadata Settings](#metadata-settings) 
 
 # Extracting pages
-To extract the pages from a pdf, go to _File/Extract Images..._ and enter the path to the pdf in the dialogue. You can use the ... Browse button to find it. When you press OK the images on all the pages will be extracted, in order, into a new folder on the desktop with the same name as the pdf (that folder must not already exist). Once it has finished, you could move the folder somewhere else if you want, but I find it's easiest to just leave it there until you have finished sorting out the songs.
+To extract the pages from a pdf, go to _File/Extract Images..._ and select the pdf in the dialogue. When you press OK the images on all the pages will be extracted, in order, into a new folder on the desktop with the same name as the pdf (that folder must not already exist). Once it has finished, you could move the folder somewhere else if you want, but I find it's easiest to just leave it there until you have finished sorting out the songs.
 
 When the extract starts an Explorer window for the output folder will be displayed. This is really just so you can see how the extract is going.
 
 When it finishes the extract, the program will automatically go back to the main form and load the folder and first song ready for identification.
 
-Occasionally, there may be images in the pdf that can't be extracted. These tend to be either bad scans or photographs/covers etc. that aren't required. The program will report the problem and skip them. If there are too many, and particularly if they are pages with music on, you can cancel from the message box and the extract will stop.
+Occasionally, there may be images in the pdf that can't be extracted. These tend to be either bad scans or photographs/covers etc. that aren't required. The program will report any errors in the list box on the progress form and skip the page or image with the problem. If there are any errors it will offer to copy all of the details of them to the clipboard at the end of the extract. You can cancel the extract at any time before it finishes. 
 
 This program uses a couple of open-source libraries to extract the images from pdfs. These haven't been written to cope with all of the possible formats that images could be stored in within pdfs, and because they are written by volunteers there's no guarantee they ever will.
 
@@ -66,6 +67,9 @@ The list of Artists in the box is just the current list of subfolders for the cu
 
 ## Duplicating pages
 You may come across a few pages have more than one song on them. You could edit them using some other s/w and separate them out. If you can't be bothered with that, the _Duplicate_ button will just make another copy of the current page. You can then enter it twice with a different artist/title.
+
+## Negatives
+Occasionally, you may see a page that is a negative - white text on a black background. When pages are extracted from a pdf they sometimes don't have any palette information, and the program can get confused about which pixels are black and which are white. It tries to work it out by looking at the corners, on the assumption they will be mostly white, but sometimes this doesn't work. The Negative button will reverse the palette on the left hand page, so that negative images become positive. This button is only available if the page is Black and White (not Greyscale or Colour).
 
 ## Filenames
 The artist names and titles you enter are being used as names of files. This places some restrictions on the characters that can be used in them. The program will prevent you entering any characters that are invalid. Of these, the most annoying one is ?. You also can't enter / and a number of other characters.
